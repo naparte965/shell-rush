@@ -1,0 +1,4 @@
+node_modules/
+dist/
+/ShellRush.html
+.DS_Store

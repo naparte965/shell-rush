@@ -1,0 +1,1 @@
+{"name":"shell-rush","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","build":"vite build && node offline.mjs"},"dependencies":{"playwright":"^1.57.0","three":"^0.180.0","vite":"^6.4.6"}}

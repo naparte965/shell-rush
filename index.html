@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>甲影突袭 · SHELL RUSH</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div id="scene"></div><div id="shade"></div><div id="flash"></div>
+<header>
+<div class="stats"><div class="avatar"><canvas id="face" width="16" height="16"></canvas></div><div><div id="hearts"></div><div class="meter"><b>⚡</b><div id="charge"></div></div></div></div>
+<div id="stage"><strong id="level"></strong><span id="goal"></span></div>
+<div class="right"><div id="score"><i></i><span id="points">000000</span></div><button id="sound" aria-label="切换音效"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3Z" fill="currentColor"/><path d="M15 8q4 4 0 8M18 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><button id="pause" aria-label="暂停"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button></div>
+</header>
+<div id="left">◀</div><div id="right">▶</div><div id="boss">赤焰首领 <progress max="14"></progress></div><div id="cross"></div><div id="combo"></div><div id="notice"></div>
+<div id="menu">
+<div id="logo"><h1 data-text="甲影突袭">甲影突袭</h1><div id="sub">SHELL RUSH</div></div>
+<button id="start"><span>▶</span> <b id="action">开始闯关</b></button>
+<div id="guide"><span><kbd>W A S D</kbd> 移动</span><span><kbd>鼠标</kbd> 转向</span><span><kbd>左键</kbd> 出拳</span><span><kbd>空格</kbd> 跳跃</span><span><kbd>Shift</kbd> 冲刺</span><span><kbd>Q</kbd> 旋风击</span></div>
+<div id="mobileGuide">左侧摇杆移动 · 右侧滑动转向 · 点击出拳</div>
+</div>
+<div id="touch"><div id="pad"><i></i></div><button data-key="KeyQ">旋风</button><button data-key="Space">跳</button><button data-key="ShiftLeft">冲</button><button id="hit">拳</button></div>
+<script type="module" src="/main.js"></script></body></html>

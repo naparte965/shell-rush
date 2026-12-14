@@ -1,0 +1,11 @@
+import {chromium} from 'playwright'
+let browser=await chromium.launch({args:['--enable-unsafe-swiftshader']})
+let p=await browser.newPage({viewport:{width:1200,height:750}})
+p.on('pageerror',console.error);p.on('console',m=>console.log(m.text().slice(0,200)))
+await p.goto('http://127.0.0.1:5173')
+await p.waitForTimeout(850)
+await p.screenshot({path:'/tmp/home.png'})
+await p.click('#start')
+await p.waitForTimeout(600)
+await p.screenshot({path:'/tmp/play.png'})
+await browser.close()
